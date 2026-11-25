@@ -153,6 +153,7 @@ a:hover{
 .obras img:hover{
     transform: scale(1.4);
     box-shadow: 0px 5px 15px rgba(73, 124, 167, 0.55);
+    background-color: #ffffffa4;
 }
 
 .obras{
