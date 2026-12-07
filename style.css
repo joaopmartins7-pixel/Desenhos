@@ -49,6 +49,7 @@ header p {
     border-radius: 15px;
     height: 100%;
     padding: 15px 20px;
+    overflow: visible;
 }
 
 .titulo-galeria{
@@ -142,23 +143,32 @@ a:hover{
     background-color: #588cb6;
 }
 
-.obras img{
+.obras img {
+    width: 200px;
+    height: 300px;
+    flex: 0 0 200px;
+    object-fit: cover;
     border-radius: 5px;
     border: 2px dotted #497ca7;
-    padding: 6px;
-    transition: 0.5s;
-    width: 200px;
+    padding: 0;
+    transition: 0.4s;
 }
 
 .obras img:hover{
+    object-fit: contain;
     transform: scale(1.4);
-    box-shadow: 0px 5px 15px rgba(73, 124, 167, 0.55);
-    background-color: #ffffffa4;
+    z-index: 10;
+    position: relative;
+    background-color: #cbdef4de;
+    border: 3px solid white;
+    padding: 3px;
+    box-shadow: 0px 5px 15px rgba(73, 124, 167, 0.45);
 }
 
 .obras{
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
+    overflow: visible;
 }
 
